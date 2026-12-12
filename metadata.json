@@ -1,0 +1,6 @@
+{
+  "name": "تحليل مقال: التأثيرات الزمنية لحرائق الغابات على طيور الغابات",
+  "description": "عرض تقديمي أكاديمي تفاعلي لتحليل دراسة Puig-Gironès وآخرين (2023) المنشورة في مجلة Forest Ecology and Management حول استجابة طيور الغابات المتوسطية لحرائق الغابات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
